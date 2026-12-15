@@ -51,6 +51,16 @@ The bundle cover changed on 2026-12-15: the old file was `lripuh8kb9214xkfvmien8
 The Gumroad listing for the bundle now uses the same corrected 16:9 file for its description image
 and `8tt5o5li8eq3zx0dg88bm3xsynyh` (600x600) as its thumbnail. Both read SAVE 46%.
 
+**Stale files: never reference these.** Gumroad still serves both old bundle covers at their original
+URLs and gives no way to delete them, so they stay publicly fetchable and keep reading SAVE 40%:
+
+- `https://public-files.gumroad.com/lripuh8kb9214xkfvmien8c4j1tw` (1280x720), stale, SAVE 40%, do not use
+- `https://public-files.gumroad.com/gj80gcbxnok9dsq6vaarjpi0zrtr` (600x600), stale, SAVE 40%, do not use
+
+The only correct bundle covers are `rs6b0x1ci80yinb0jed52y4tbx7b` (1280x720) and
+`8tt5o5li8eq3zx0dg88bm3xsynyh` (600x600), both reading SAVE 46%. If you are picking a bundle image,
+check the percentage on the downloaded pixels, not the file name, the page text or the alt text.
+
 ## Editing
 
 The pages are generated, not hand-written. The generator lives outside this repo (a Python
