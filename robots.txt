@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tmbtp-public.github.io/planners/sitemap.xml
