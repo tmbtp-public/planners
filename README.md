@@ -34,7 +34,7 @@ images are deleted, the matching image here breaks. This table says what to repl
 | --- | --- | --- |
 | undated-weekly-planner.html | cover | 5bdf95tapkrn94pnai9dgki2zht3 |
 | adhd-daily-focus-planner.html | cover | j3hwkfgp439rvxmzar22u3qvs82k |
-| fresh-start-planner-bundle.html | cover | lripuh8kb9214xkfvmien8c4j1tw |
+| fresh-start-planner-bundle.html | cover | rs6b0x1ci80yinb0jed52y4tbx7b |
 | adhd-weekly-reset-planner.html | cover | lrdlcm5ur52yypll4dxo0v36ytxf |
 | monthly-budget-planner.html | cover | 7s3vpqncdlvfasv8arhxd67q4jg5 |
 | paycheck-budget-debt-snowball-planner.html | cover | q3rchklwbhwc9hr6njjvxquelcvw |
@@ -46,6 +46,10 @@ images are deleted, the matching image here breaks. This table says what to repl
 | adhd-money-bundle-spreadsheet.html | Closer look | o0tjc2i56el2cb9tnhp7crtimdn4 |
 
 Full URL for each is `https://public-files.gumroad.com/<file ID>`.
+
+The bundle cover changed on 2026-12-15: the old file was `lripuh8kb9214xkfvmien8c4j1tw`.
+The Gumroad listing for the bundle now uses the same corrected 16:9 file for its description image
+and `8tt5o5li8eq3zx0dg88bm3xsynyh` (600x600) as its thumbnail. Both read SAVE 46%.
 
 ## Editing
 
@@ -65,4 +69,6 @@ Content rules used when the pages were written:
 One H1 per page, unique title and meta description, Product and Breadcrumb structured data,
 descriptive alt text, internal links between related products, canonical tags, `sitemap.xml`
 (10 URLs) and `robots.txt` pointing at it. Sitemap submitted to Google Search Console on
-2026-12-15.
+2026-12-15; Google first reported "Impossible de récupérer le sitemap" (server side checked: 200,
+application/xml, valid XML, allowed by robots.txt) and the sitemap was resubmitted the same evening.
+Property owners in Search Console: smi3nat@gmail.com and tmbtp.public@gmail.com.
